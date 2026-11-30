@@ -1,44 +1,44 @@
 {
   "sources": {
     "npg_live_power_cuts": {
-      "last_try_utc": "2026-11-30T08:30:01.000112+00:00",
+      "last_try_utc": "2026-11-30T21:45:20.000082+00:00",
       "ok": true,
       "http": 200,
-      "bytes": 310099,
-      "rows": 253,
-      "live_unplanned_incidents": 5,
-      "customers_off_confirmed_plus_predicted": 557
+      "bytes": 792844,
+      "rows": 581,
+      "live_unplanned_incidents": 13,
+      "customers_off_confirmed_plus_predicted": 1117
     },
     "nged_live_power_cuts": {
-      "last_try_utc": "2026-11-30T08:25:20.000127+00:00",
+      "last_try_utc": "2026-11-30T21:45:20.000082+00:00",
       "ok": true,
       "http": 200,
-      "bytes": 2471
+      "bytes": 7030
     },
     "nged_live_detailed_power_cuts": {
-      "last_try_utc": "2026-11-30T08:25:20.000127+00:00",
+      "last_try_utc": "2026-11-30T21:45:20.000082+00:00",
       "ok": true,
       "http": 200,
-      "bytes": 3088
+      "bytes": 5418
     },
     "ukpn_live_faults": {
-      "last_try_utc": "2026-11-30T08:25:20.000127+00:00",
+      "last_try_utc": "2026-11-30T21:45:20.000082+00:00",
       "ok": true,
       "http": 200,
-      "bytes": 163692
+      "bytes": 225168
     },
     "metoffice_warnings_uk": {
-      "last_try_utc": "2026-11-30T08:25:20.000127+00:00",
+      "last_try_utc": "2026-11-30T21:45:20.000082+00:00",
       "ok": true,
       "http": 200,
-      "bytes": 10073
+      "bytes": 10990
     },
     "ukv_gusts_npg_area": {
-      "last_try_utc": "2026-11-30T07:54:37.041343+00:00",
+      "last_try_utc": "2026-11-30T21:12:06.811302+00:00",
       "ok": true,
       "http": 200,
-      "bytes": 512960
+      "bytes": 511888
     }
   },
-  "updated_utc": "2026-11-30T08:30:02.519139+00:00"
+  "updated_utc": "2026-11-30T21:45:22.787879+00:00"
 }
