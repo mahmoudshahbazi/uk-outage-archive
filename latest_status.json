@@ -1,13 +1,13 @@
 {
   "sources": {
     "npg_live_power_cuts": {
-      "last_try_utc": "2026-12-17T14:25:20.000112+00:00",
+      "last_try_utc": "2026-12-17T14:30:01.000104+00:00",
       "ok": true,
       "http": 200,
-      "bytes": 241563,
-      "rows": 186,
-      "live_unplanned_incidents": 9,
-      "customers_off_confirmed_plus_predicted": 599
+      "bytes": 265526,
+      "rows": 204,
+      "live_unplanned_incidents": 10,
+      "customers_off_confirmed_plus_predicted": 706
     },
     "nged_live_power_cuts": {
       "last_try_utc": "2026-12-17T14:20:20.000099+00:00",
@@ -40,5 +40,5 @@
       "bytes": 511421
     }
   },
-  "updated_utc": "2026-12-17T14:25:20.968208+00:00"
+  "updated_utc": "2026-12-17T14:30:02.041735+00:00"
 }
