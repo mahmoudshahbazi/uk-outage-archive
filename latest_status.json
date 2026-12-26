@@ -1,10 +1,10 @@
 {
   "sources": {
     "npg_live_power_cuts": {
-      "last_try_utc": "2026-12-26T00:25:20.000097+00:00",
+      "last_try_utc": "2026-12-26T00:30:01.000111+00:00",
       "ok": true,
       "http": 200,
-      "bytes": 266797,
+      "bytes": 266908,
       "rows": 184,
       "live_unplanned_incidents": 8,
       "customers_off_confirmed_plus_predicted": 967
@@ -40,5 +40,5 @@
       "bytes": 514597
     }
   },
-  "updated_utc": "2026-12-26T00:25:22.365494+00:00"
+  "updated_utc": "2026-12-26T00:30:01.892336+00:00"
 }
